@@ -1,0 +1,1 @@
+import{t as e}from"./preload-helper.DujfdzVc.js";document.querySelector(`#muestra`)&&typeof HTMLDialogElement<`u`&&e(async()=>{let{setupReader:e}=await import(`./reader.BqiSPSC7.js`);return{setupReader:e}},[]).then(({setupReader:e})=>e());
