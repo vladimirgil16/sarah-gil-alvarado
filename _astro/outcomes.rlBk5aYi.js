@@ -1,0 +1,1 @@
+function e(e){let t=document.body.dataset.book;t&&window.dispatchEvent(new CustomEvent(`sarah:accion`,{detail:{action:e,book:t}}))}export{e as t};

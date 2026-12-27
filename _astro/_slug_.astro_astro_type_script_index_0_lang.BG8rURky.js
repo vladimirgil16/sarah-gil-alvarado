@@ -1,0 +1,1 @@
+import{t}from"./outcomes.rlBk5aYi.js";for(let e of document.querySelectorAll(`[data-store]`))e.addEventListener(`click`,()=>t(e.dataset.store===`kindle`?`tienda_kindle`:`tienda_impreso`));
